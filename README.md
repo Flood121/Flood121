@@ -1,4 +1,4 @@
-## All about me# 
+## All about me ##
 
 Hi hi. I'm Louie
 
@@ -15,11 +15,11 @@ I’m a big math enthusiast and self-taught coder currently on a gap year after 
 - Creating a horror manga & digital art projects  
 - Playing alot of piano and guitar, trying to conquer chopin's ballade no.3 currently
 - Continuing to learn Japanese (At an N3 level now, hoping to have all kanji mastered by the end of the year)
-- 
+- Still off ice training for figure skating, no rink access until next year though :(
 
 ---
 
-### 🌱 Fun Facts About Me
+### Fun Facts About Me
 - Figure skater with big dreams (I'll land a triple axel one day) 
 - Obsessed with routines, patterns, and clever coding tricks
 - Big videogame nerd aswell (Undertale is my favourite)
@@ -28,10 +28,11 @@ I’m a big math enthusiast and self-taught coder currently on a gap year after 
 
 ---
 
-### 📚 Current Learning Stack
+### Current Learning Stack
 Languages: Python • C++ (in progress) • R (soon) • HTML/CSS/JS (basic)  
+Math: Logic, Linear algebra and ODE's.
 Tools: Git • Jupyter Notebook • Pandas • NumPy • Matplotlib  
 Platforms: Codecademy • LeetCode • Kaggle • edX • QuantQuestions
 
-I have too many hobbies...
+### I have too many hobbies...
 
