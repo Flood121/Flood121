@@ -2,10 +2,10 @@
 
 Hi hi. I'm Louie
 
-🎸 Guitarist • 🎹 Pianist • ⛸️ Figure Skater • 💻 Aspiring Quant • 🧑‍🎨 Digital artist • Master of having too many hobbies
+ Guitarist •  Pianist • Figure Skater • Aspiring Quant • Digital artist • Master of having too many hobbies
 
 I’m a big math enthusiast and self-taught coder currently on a gap year after dropping out of University of Bristol (many reasons why). Using this as a springboard, chasing my goals with skating and math. I love blending creativity with logic and seeing what cool things can be made from it. Super self motivated and determined in everything I do. 
----
+-
 
 ### What I’m Up To this year
 - Deep-diving into Python, solving problems, building data models & algorithms
